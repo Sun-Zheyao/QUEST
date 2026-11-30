@@ -1,0 +1,677 @@
+[
+  {
+    "dataset_id": "D01",
+    "family_id": "F01",
+    "rows": 39424,
+    "features": [
+      "month",
+      "reporting_carrier",
+      "origin",
+      "destination",
+      "distance_mean",
+      "scheduled_departure_hour_sin",
+      "scheduled_departure_hour_cos"
+    ],
+    "provenance": {
+      "source_base": "https://transtats.bts.gov/PREZIP",
+      "year": 2022,
+      "months": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "expression": "eligible Cancelled=0, Diverted=0, ArrDelay observed; k=count ArrDelay<15; n=count"
+    }
+  },
+  {
+    "dataset_id": "D02",
+    "family_id": "F01",
+    "rows": 37834,
+    "features": [
+      "month",
+      "reporting_carrier",
+      "origin",
+      "destination",
+      "distance_mean",
+      "scheduled_departure_hour_sin",
+      "scheduled_departure_hour_cos"
+    ],
+    "provenance": {
+      "source_base": "https://transtats.bts.gov/PREZIP",
+      "year": 2023,
+      "months": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "expression": "eligible Cancelled=0, Diverted=0, ArrDelay observed; k=count ArrDelay<15; n=count"
+    }
+  },
+  {
+    "dataset_id": "D03",
+    "family_id": "F01",
+    "rows": 39060,
+    "features": [
+      "month",
+      "reporting_carrier",
+      "origin",
+      "destination",
+      "distance_mean",
+      "scheduled_departure_hour_sin",
+      "scheduled_departure_hour_cos"
+    ],
+    "provenance": {
+      "source_base": "https://transtats.bts.gov/PREZIP",
+      "year": 2024,
+      "months": [
+        1,
+        4,
+        7,
+        10
+      ],
+      "expression": "eligible Cancelled=0, Diverted=0, ArrDelay observed; k=count ArrDelay<15; n=count"
+    }
+  },
+  {
+    "dataset_id": "D04",
+    "family_id": "F02",
+    "rows": 96852,
+    "features": [
+      "lei",
+      "state_code",
+      "county_code",
+      "derived_loan_product_type",
+      "loan_purpose",
+      "loan_type",
+      "lien_status",
+      "occupancy_type",
+      "construction_method",
+      "manufactured_home_secured_property_type",
+      "applicant_age",
+      "derived_sex",
+      "derived_race",
+      "derived_ethnicity"
+    ],
+    "provenance": {
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2023&states=AL&actions_taken=1,2,3",
+      "geographic_scope": "Alabama (pre-registered compute-bounded slice)",
+      "expression": "eligible action_taken in {1,2,3}; k=count action in {1,2}; n=count"
+    }
+  },
+  {
+    "dataset_id": "D05",
+    "family_id": "F02",
+    "rows": 105828,
+    "features": [
+      "lei",
+      "state_code",
+      "county_code",
+      "derived_loan_product_type",
+      "loan_purpose",
+      "loan_type",
+      "lien_status",
+      "occupancy_type",
+      "construction_method",
+      "manufactured_home_secured_property_type",
+      "applicant_age",
+      "derived_sex",
+      "derived_race",
+      "derived_ethnicity"
+    ],
+    "provenance": {
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2024&states=AL&actions_taken=1,2,3",
+      "geographic_scope": "Alabama (pre-registered compute-bounded slice)",
+      "expression": "eligible action_taken in {1,2,3}; k=count action in {1,2}; n=count"
+    }
+  },
+  {
+    "dataset_id": "D06",
+    "family_id": "F02",
+    "rows": 114786,
+    "features": [
+      "lei",
+      "state_code",
+      "county_code",
+      "derived_loan_product_type",
+      "loan_purpose",
+      "loan_type",
+      "lien_status",
+      "occupancy_type",
+      "construction_method",
+      "manufactured_home_secured_property_type",
+      "applicant_age",
+      "derived_sex",
+      "derived_race",
+      "derived_ethnicity"
+    ],
+    "provenance": {
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2025&states=AL&actions_taken=1,2,3",
+      "geographic_scope": "Alabama (pre-registered compute-bounded slice)",
+      "expression": "eligible action_taken in {1,2,3}; k=count action in {1,2}; n=count"
+    }
+  },
+  {
+    "dataset_id": "D07",
+    "family_id": "F03",
+    "rows": 273037,
+    "features": [
+      "station_id",
+      "month",
+      "latitude",
+      "longitude",
+      "elevation",
+      "state"
+    ],
+    "provenance": {
+      "source_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2022.csv.gz",
+      "stations_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+      "scope": "US station IDs",
+      "year": 2022,
+      "expression": "eligible ELEMENT=PRCP and Q_FLAG blank; k=count value>=10 tenths mm; n=count valid days"
+    }
+  },
+  {
+    "dataset_id": "D08",
+    "family_id": "F03",
+    "rows": 282739,
+    "features": [
+      "station_id",
+      "month",
+      "latitude",
+      "longitude",
+      "elevation",
+      "state"
+    ],
+    "provenance": {
+      "source_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2023.csv.gz",
+      "stations_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+      "scope": "US station IDs",
+      "year": 2023,
+      "expression": "eligible ELEMENT=PRCP and Q_FLAG blank; k=count value>=10 tenths mm; n=count valid days"
+    }
+  },
+  {
+    "dataset_id": "D09",
+    "family_id": "F03",
+    "rows": 291914,
+    "features": [
+      "station_id",
+      "month",
+      "latitude",
+      "longitude",
+      "elevation",
+      "state"
+    ],
+    "provenance": {
+      "source_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_year/2024.csv.gz",
+      "stations_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+      "scope": "US station IDs",
+      "year": 2024,
+      "expression": "eligible ELEMENT=PRCP and Q_FLAG blank; k=count value>=10 tenths mm; n=count valid days"
+    }
+  },
+  {
+    "dataset_id": "D10",
+    "family_id": "F04",
+    "rows": 2214,
+    "features": [
+      "UNITID",
+      "INSTNM",
+      "STABBR",
+      "CONTROL",
+      "ICLEVEL",
+      "LOCALE",
+      "HBCU",
+      "DEGGRANT",
+      "cohort_type"
+    ],
+    "provenance": {
+      "gr_url": "https://nces.ed.gov/ipeds/datacenter/data/GR2021.zip",
+      "hd_url": "https://nces.ed.gov/ipeds/datacenter/data/HD2021.zip",
+      "academic_year": "2021-22",
+      "expression": "n=GRTOTLT at GRTYPE=2; k=GRTOTLT at GRTYPE=3"
+    }
+  },
+  {
+    "dataset_id": "D11",
+    "family_id": "F04",
+    "rows": 2242,
+    "features": [
+      "UNITID",
+      "INSTNM",
+      "STABBR",
+      "CONTROL",
+      "ICLEVEL",
+      "LOCALE",
+      "HBCU",
+      "DEGGRANT",
+      "cohort_type"
+    ],
+    "provenance": {
+      "gr_url": "https://nces.ed.gov/ipeds/datacenter/data/GR2022.zip",
+      "hd_url": "https://nces.ed.gov/ipeds/datacenter/data/HD2022.zip",
+      "academic_year": "2022-23",
+      "expression": "n=GRTOTLT at GRTYPE=2; k=GRTOTLT at GRTYPE=3"
+    }
+  },
+  {
+    "dataset_id": "D12",
+    "family_id": "F04",
+    "rows": 2229,
+    "features": [
+      "UNITID",
+      "INSTNM",
+      "STABBR",
+      "CONTROL",
+      "ICLEVEL",
+      "LOCALE",
+      "HBCU",
+      "DEGGRANT",
+      "cohort_type"
+    ],
+    "provenance": {
+      "gr_url": "https://nces.ed.gov/ipeds/datacenter/data/GR2023.zip",
+      "hd_url": "https://nces.ed.gov/ipeds/datacenter/data/HD2023.zip",
+      "academic_year": "2023-24",
+      "expression": "n=GRTOTLT at GRTYPE=2; k=GRTOTLT at GRTYPE=3"
+    }
+  },
+  {
+    "dataset_id": "D13",
+    "family_id": "F05",
+    "rows": 3152,
+    "features": [
+      "state",
+      "county_name",
+      "county_fips",
+      "prior_election_dem_share",
+      "prior_election_other_share",
+      "prior_election_total_votes_log"
+    ],
+    "provenance": {
+      "source_url": "https://minio.lab.sspcloud.fr/lgaliana/data/python-ENSAE/countypres_2000-2024.csv",
+      "target_year": 2016,
+      "lag_year": 2012,
+      "expression": "k=sum(candidatevotes where party=DEMOCRAT); n=max(totalvotes)"
+    }
+  },
+  {
+    "dataset_id": "D14",
+    "family_id": "F05",
+    "rows": 2305,
+    "features": [
+      "state",
+      "county_name",
+      "county_fips",
+      "prior_election_dem_share",
+      "prior_election_other_share",
+      "prior_election_total_votes_log"
+    ],
+    "provenance": {
+      "source_url": "https://minio.lab.sspcloud.fr/lgaliana/data/python-ENSAE/countypres_2000-2024.csv",
+      "target_year": 2020,
+      "lag_year": 2016,
+      "expression": "k=sum(candidatevotes where party=DEMOCRAT); n=max(totalvotes)"
+    }
+  },
+  {
+    "dataset_id": "D15",
+    "family_id": "F05",
+    "rows": 2029,
+    "features": [
+      "state",
+      "county_name",
+      "county_fips",
+      "prior_election_dem_share",
+      "prior_election_other_share",
+      "prior_election_total_votes_log"
+    ],
+    "provenance": {
+      "source_url": "https://minio.lab.sspcloud.fr/lgaliana/data/python-ENSAE/countypres_2000-2024.csv",
+      "target_year": 2024,
+      "lag_year": 2020,
+      "expression": "k=sum(candidatevotes where party=DEMOCRAT); n=max(totalvotes)"
+    }
+  },
+  {
+    "dataset_id": "D16",
+    "family_id": "F06",
+    "rows": 631,
+    "features": [
+      "game_id",
+      "game_date",
+      "week",
+      "posteam",
+      "defteam",
+      "home_away",
+      "passer_player_id",
+      "mean_air_yards",
+      "shotgun_share",
+      "no_huddle_share",
+      "pressure_proxy_share"
+    ],
+    "provenance": {
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.parquet",
+      "season": 2022,
+      "expression": "eligible=pass_attempt==1 and completion observed; k=sum(complete_pass); n=count"
+    }
+  },
+  {
+    "dataset_id": "D17",
+    "family_id": "F06",
+    "rows": 631,
+    "features": [
+      "game_id",
+      "game_date",
+      "week",
+      "posteam",
+      "defteam",
+      "home_away",
+      "passer_player_id",
+      "mean_air_yards",
+      "shotgun_share",
+      "no_huddle_share",
+      "pressure_proxy_share"
+    ],
+    "provenance": {
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.parquet",
+      "season": 2023,
+      "expression": "eligible=pass_attempt==1 and completion observed; k=sum(complete_pass); n=count"
+    }
+  },
+  {
+    "dataset_id": "D18",
+    "family_id": "F06",
+    "rows": 620,
+    "features": [
+      "game_id",
+      "game_date",
+      "week",
+      "posteam",
+      "defteam",
+      "home_away",
+      "passer_player_id",
+      "mean_air_yards",
+      "shotgun_share",
+      "no_huddle_share",
+      "pressure_proxy_share"
+    ],
+    "provenance": {
+      "source_url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.parquet",
+      "season": 2024,
+      "expression": "eligible=pass_attempt==1 and completion observed; k=sum(complete_pass); n=count"
+    }
+  },
+  {
+    "dataset_id": "D19",
+    "family_id": "F07",
+    "rows": 1294,
+    "features": [
+      "event_date",
+      "server",
+      "opponent",
+      "Court",
+      "Surface",
+      "Tournament",
+      "Round",
+      "server_hand",
+      "opponent_hand"
+    ],
+    "provenance": {
+      "source_urls": [
+        "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-m-stats-ServeBasics.csv",
+        "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-m-matches.csv"
+      ],
+      "year": 2022,
+      "expression": "ServeBasics row=1; k=pts_won; n=pts"
+    }
+  },
+  {
+    "dataset_id": "D20",
+    "family_id": "F07",
+    "rows": 1240,
+    "features": [
+      "event_date",
+      "server",
+      "opponent",
+      "Court",
+      "Surface",
+      "Tournament",
+      "Round",
+      "server_hand",
+      "opponent_hand"
+    ],
+    "provenance": {
+      "source_urls": [
+        "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-m-stats-ServeBasics.csv",
+        "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-m-matches.csv"
+      ],
+      "year": 2023,
+      "expression": "ServeBasics row=1; k=pts_won; n=pts"
+    }
+  },
+  {
+    "dataset_id": "D21",
+    "family_id": "F07",
+    "rows": 1534,
+    "features": [
+      "event_date",
+      "server",
+      "opponent",
+      "Court",
+      "Surface",
+      "Tournament",
+      "Round",
+      "server_hand",
+      "opponent_hand"
+    ],
+    "provenance": {
+      "source_urls": [
+        "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-m-stats-ServeBasics.csv",
+        "https://raw.githubusercontent.com/JeffSackmann/tennis_MatchChartingProject/master/charting-m-matches.csv"
+      ],
+      "year": 2024,
+      "expression": "ServeBasics row=1; k=pts_won; n=pts"
+    }
+  },
+  {
+    "dataset_id": "D22",
+    "family_id": "F08",
+    "rows": 1885,
+    "features": [
+      "match_id",
+      "match_date",
+      "competition",
+      "season",
+      "player_id",
+      "team",
+      "opponent",
+      "position",
+      "mean_pass_length",
+      "pressured_pass_share",
+      "mean_start_x",
+      "mean_start_y"
+    ],
+    "provenance": {
+      "source": "https://raw.githubusercontent.com/statsbomb/open-data/master/data",
+      "competition_id": 43,
+      "season_id": 106,
+      "expression": "open play iff pass.type absent; k=pass.outcome absent; n=count"
+    }
+  },
+  {
+    "dataset_id": "D23",
+    "family_id": "F08",
+    "rows": 1475,
+    "features": [
+      "match_id",
+      "match_date",
+      "competition",
+      "season",
+      "player_id",
+      "team",
+      "opponent",
+      "position",
+      "mean_pass_length",
+      "pressured_pass_share",
+      "mean_start_x",
+      "mean_start_y"
+    ],
+    "provenance": {
+      "source": "https://raw.githubusercontent.com/statsbomb/open-data/master/data",
+      "competition_id": 55,
+      "season_id": 43,
+      "expression": "open play iff pass.type absent; k=pass.outcome absent; n=count"
+    }
+  },
+  {
+    "dataset_id": "D24",
+    "family_id": "F08",
+    "rows": 1471,
+    "features": [
+      "match_id",
+      "match_date",
+      "competition",
+      "season",
+      "player_id",
+      "team",
+      "opponent",
+      "position",
+      "mean_pass_length",
+      "pressured_pass_share",
+      "mean_start_x",
+      "mean_start_y"
+    ],
+    "provenance": {
+      "source": "https://raw.githubusercontent.com/statsbomb/open-data/master/data",
+      "competition_id": 55,
+      "season_id": 282,
+      "expression": "open play iff pass.type absent; k=pass.outcome absent; n=count"
+    }
+  },
+  {
+    "dataset_id": "D25",
+    "family_id": "F09",
+    "rows": 780,
+    "features": [
+      "playerID",
+      "teamID",
+      "lgID",
+      "stint",
+      "age",
+      "bats",
+      "throws",
+      "G",
+      "prior_year_batting_average",
+      "prior_year_plate_appearances_log",
+      "primary_position"
+    ],
+    "provenance": {
+      "source_url": "https://cran.r-project.org/src/contrib/Lahman_14.0-0.tar.gz",
+      "season": 2022,
+      "package_version": "14.0-0",
+      "expression": "k=H; n=AB"
+    }
+  },
+  {
+    "dataset_id": "D26",
+    "family_id": "F09",
+    "rows": 710,
+    "features": [
+      "playerID",
+      "teamID",
+      "lgID",
+      "stint",
+      "age",
+      "bats",
+      "throws",
+      "G",
+      "prior_year_batting_average",
+      "prior_year_plate_appearances_log",
+      "primary_position"
+    ],
+    "provenance": {
+      "source_url": "https://cran.r-project.org/src/contrib/Lahman_14.0-0.tar.gz",
+      "season": 2023,
+      "package_version": "14.0-0",
+      "expression": "k=H; n=AB"
+    }
+  },
+  {
+    "dataset_id": "D27",
+    "family_id": "F09",
+    "rows": 726,
+    "features": [
+      "playerID",
+      "teamID",
+      "lgID",
+      "stint",
+      "age",
+      "bats",
+      "throws",
+      "G",
+      "prior_year_batting_average",
+      "prior_year_plate_appearances_log",
+      "primary_position"
+    ],
+    "provenance": {
+      "source_url": "https://cran.r-project.org/src/contrib/Lahman_14.0-0.tar.gz",
+      "season": 2024,
+      "package_version": "14.0-0",
+      "expression": "k=H; n=AB"
+    }
+  },
+  {
+    "dataset_id": "D28",
+    "family_id": "F10",
+    "rows": 33638,
+    "features": [
+      "agency",
+      "complaint_type",
+      "borough",
+      "creation_week",
+      "creation_month"
+    ],
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=agency%2Ccomplaint_type%2Cborough%2Cdate_extract_woy%28created_date%29+AS+creation_week%2Ccount%28%2A%29+AS+n%2Csum%28CASE+WHEN+closed_date+IS+NOT+NULL+AND+date_diff_d%28created_date%2Cclosed_date%29+%3C%3D+30+THEN+1+ELSE+0+END%29+AS+k&%24where=created_date+%3E%3D+%222022-01-01T00%3A00%3A00%22+AND+created_date+%3C+%222023-01-01T00%3A00%3A00%22&%24group=agency%2Ccomplaint_type%2Cborough%2Cdate_extract_woy%28created_date%29&%24limit=50000",
+      "cohort_year": 2022,
+      "expression": "n=count requests; k=count closed_date-created_date <=30 days; query executed server-side"
+    }
+  },
+  {
+    "dataset_id": "D29",
+    "family_id": "F10",
+    "rows": 34105,
+    "features": [
+      "agency",
+      "complaint_type",
+      "borough",
+      "creation_week",
+      "creation_month"
+    ],
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=agency%2Ccomplaint_type%2Cborough%2Cdate_extract_woy%28created_date%29+AS+creation_week%2Ccount%28%2A%29+AS+n%2Csum%28CASE+WHEN+closed_date+IS+NOT+NULL+AND+date_diff_d%28created_date%2Cclosed_date%29+%3C%3D+30+THEN+1+ELSE+0+END%29+AS+k&%24where=created_date+%3E%3D+%222023-01-01T00%3A00%3A00%22+AND+created_date+%3C+%222024-01-01T00%3A00%3A00%22&%24group=agency%2Ccomplaint_type%2Cborough%2Cdate_extract_woy%28created_date%29&%24limit=50000",
+      "cohort_year": 2023,
+      "expression": "n=count requests; k=count closed_date-created_date <=30 days; query executed server-side"
+    }
+  },
+  {
+    "dataset_id": "D30",
+    "family_id": "F10",
+    "rows": 33742,
+    "features": [
+      "agency",
+      "complaint_type",
+      "borough",
+      "creation_week",
+      "creation_month"
+    ],
+    "provenance": {
+      "source_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=agency%2Ccomplaint_type%2Cborough%2Cdate_extract_woy%28created_date%29+AS+creation_week%2Ccount%28%2A%29+AS+n%2Csum%28CASE+WHEN+closed_date+IS+NOT+NULL+AND+date_diff_d%28created_date%2Cclosed_date%29+%3C%3D+30+THEN+1+ELSE+0+END%29+AS+k&%24where=created_date+%3E%3D+%222024-01-01T00%3A00%3A00%22+AND+created_date+%3C+%222025-01-01T00%3A00%3A00%22&%24group=agency%2Ccomplaint_type%2Cborough%2Cdate_extract_woy%28created_date%29&%24limit=50000",
+      "cohort_year": 2024,
+      "expression": "n=count requests; k=count closed_date-created_date <=30 days; query executed server-side"
+    }
+  }
+]
