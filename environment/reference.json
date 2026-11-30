@@ -1,0 +1,15 @@
+{
+  "python": "3.10",
+  "operating_system": "Linux x86_64",
+  "allocated_cpu_cores": 12,
+  "allocated_memory_gib": 90,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_memory_gib": 24,
+  "nvidia_driver": "580.76.05",
+  "torch": "2.13.0+cu130",
+  "torch_cuda_runtime": "13.0",
+  "torch_dtype": "float64",
+  "seed": 20260809,
+  "profile_outer_maxfun": 12,
+  "profile_inner_maxfun": 9
+}
